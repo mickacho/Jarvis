@@ -1,6 +1,4 @@
-# 🤖 Jrvis
-
-**Watch The Detailed Video To Set-up This Model**: https://www.youtube.com/watch?v=BhOsnGC_sAA
+# 🤖 Jarvis
 
 ### Next-Generation Personal AI Assistant — By FatihMakes
 
@@ -10,7 +8,7 @@ Built for intelligent automation.
 ---
 ## ✨ Overview
 
-**Jrvis** is an advanced voice-driven AI assistant designed to turn your computer into an interactive intelligent system.
+**Jarvis** is an advanced voice-driven AI assistant designed to turn your computer into an interactive intelligent system.
 Speak naturally — it listens, understands context, responds with a human-like voice, and executes tasks across your system automatically.
 Designed for speed, autonomy, and real-world usability.
 ---
@@ -26,7 +24,7 @@ Designed for speed, autonomy, and real-world usability.
 * **Keyboard input** — Type commands directly from the UI without speaking
 
 ---
-## 🆕 What's New in XXXV
+## 🆕 What's New in Jarvis
 
 * 🎮 Steam & Epic Games integration — install, update, schedule, auto-shutdown
 * 🔇 Mute button (F4 / click) — no more Jarvis picking up side conversations
@@ -42,8 +40,8 @@ Designed for speed, autonomy, and real-world usability.
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-XXXV.git
-cd Mark-XXXV
+git clone https://github.com/mickacho/Jarvis.git
+cd Jarvis
 pip install -r requirements.txt
 playwright install
 python main.py
@@ -66,8 +64,3 @@ Licensed under **Creative Commons BY-NC 4.0**.
 
 Engineered by a 17-year-old building a real JARVIS-style assistant.
 ⭐ Star the repository to support the project.
----
-If you have questions, issues, or just want to say hi:
-
-* YouTube: [@FatihMakes](https://www.youtube.com/@FatihMakes)
-* Instagram: [@fatihmakes](https://www.instagram.com/fatihmakes/)
