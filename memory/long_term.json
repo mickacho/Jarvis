@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "name": {
+      "value": "Mark",
+      "updated": "2026-04-17"
+    }
+  },
+  "preferences": {},
+  "projects": {},
+  "relationships": {
+    "jarvis": {
+      "value": "AI assistant",
+      "updated": "2026-04-07"
+    }
+  },
+  "wishes": {},
+  "notes": {
+    "heard_by_jarvis": {
+      "value": "can be heard by Jarvis",
+      "updated": "2026-04-07"
+    }
+  }
+}
